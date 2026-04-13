@@ -46,3 +46,24 @@ This repository provides a high-level security framework aligned with CIS Contro
 - Reduced attack surface
 - Faster incident response
 - Improved compliance readiness
+
+```mermaid
+flowchart LR
+    A[Users] --> B[Identity & Access Management]
+    B --> C[MFA]
+    B --> D[RBAC]
+
+    A --> E[Endpoints]
+    E --> F[Patch Management]
+    E --> G[Endpoint Protection]
+
+    A --> H[Network]
+    H --> I[Firewalls]
+    H --> J[VLAN Segmentation]
+
+    K[Logging & Monitoring] --> L[SIEM]
+    L --> M[Incident Response]
+
+    M --> N[Containment]
+    M --> O[Recovery]
+```
